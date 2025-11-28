@@ -52,7 +52,26 @@
     footer{margin-top:30px;padding:18px;border-radius:10px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);display:flex;justify-content:space-between}
     .muted{opacity:.7;font-size:13px}
 
-    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+    @media(max-width:900px){
+  .hero{
+    grid-template-columns:1fr !important;
+  }
+  aside{
+    margin-top:20px;
+    width:100% !important;
+  }
+  header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+  nav{
+    width:100%;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+}}
   </style>
 </head>
 <body>
@@ -119,4 +138,51 @@
 
       <section id="roadmap"><h2>Roadmap</h2><div class="road">
         <div class="step"><div class="dot"></div><div><strong>Phase 1 — Outbreak</strong><div class="muted small">Launch • Website • First 1k holders</div></div></div>
-        <div class="step"><div class="dot"></div><div><strong>Phase 2 — Spread
+        <div class="step"><div class="dot"></div><div><strong>Phase 2 — Spread</strong><div class="muted small">Memes • Raids • Influencers • Chaos</div></div></div>
+        <div class="step"><div class="dot"></div><div><strong>Phase 3 — Contagion</strong><div class="muted small">Listings • Partnerships • Maximum exposure</div></div></div>
+      </div></section>
+    </div>
+
+    <aside>
+      <div style="font-weight:800;font-size:14px;margin-bottom:8px">Live</div>
+      <div class="muted small">Price • Marketcap • Volume</div>
+      <div style="margin-top:6px;font-size:22px;font-weight:900">--</div>
+      <div class="muted small">--</div>
+
+      <div style="margin-top:16px" class="muted small">
+        $CNCR thrives on chaos, community energy, and relentless meme pressure.
+        The more it spreads, the louder it gets. No central control—only viral momentum.
+      </div>
+
+      <div style="margin-top:16px;padding-top:12px;border-top:1px dashed rgba(255,255,255,0.04)">
+        <h4 style="margin-bottom:8px">Join The Outbreak</h4>
+        <a class="twitter-btn" href="https://x.com/CancerTokenSol" target="_blank">⚡ Follow on Twitter</a>
+      </div>
+    </aside>
+  </div>
+
+  <section style="margin-top:18px">
+    <h2>Legal / Disclaimer</h2>
+    <div class="panel muted small">
+      This project is an unserious, high-risk memecoin.<br>
+      If you decide to go all-in and lose everything — that’s between you and your WiFi connection.<br>
+      Enjoy responsibly… or irresponsibly. Your call.
+    </div>
+  </section>
+</main>
+
+<footer>
+   <div class="muted">© <strong>CancerToken</strong></div>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  const CONFIG = { supply:'1,000,000,000', buyLink:'https://pump.fun'};
+  document.getElementById('supply').textContent = CONFIG.supply;
+  document.getElementById('buyBtn').href = CONFIG.buyLink;
+})();
+</script>
+</body>
+</html>
